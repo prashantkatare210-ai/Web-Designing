@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav {
+
+
+    background: white;
+    width: 100%;
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+
+
+}
+
+.menu a {
+    text-decoration: none;
+    color: oklch(0.66 0.25 2.47);
+    font-weight: 200;
+    font-size: 24px;
+    text-transform: uppercase;
+    font-family: monospace;
+    padding: 0 10px;
+}
+.hamburger{
+    display: none;
+    font-size: 30px;
+    color: #ff2b85;
+    cursor: pointer;
+}
+
+/* banner css start */
+.banner {
+    /* background: yellowgreen; */
+    /* background: linear-gradient(to right,blue,yellow,red); */
+    background-image: url(/image/kerala-food.png);
+    width: 100%;
+    height: 450px;
+    background-position: center;
+    background-size: cover;
+}
+
+.banner h1 {
+    text-align: center;
+    font-size: 50px;
+    background: black;
+    color: white;
+    text-transform: uppercase;
+    position: relative;
+    top: 40%;
+    margin: auto;
+    width: 50%;
+}
+
+.news {
+    background: #ff2b85;
+    width: 100%px;
+    height: 50px;
+}
+
+.news marquee {
+    color: white;
+    font-size: 30px;
+    line-height: 50px;
+}
+
+.about {
+    padding: 150px 200px;
+    text-align: center;
+    background: rgb(212, 211, 211);
+}
+
+.about h2 {
+    text-transform: uppercase;
+    font-family: cursive;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px blue;
+    margin-bottom: 10px;
+    color: green;
+}
+
+.about p {
+    line-height: 20px;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.about button {
+    width: 200px;
+    height: 33px;
+    background: #ff2b85;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 4px 3px 3px black;
+    text-transform: uppercase;
+}
+
+.press {
+    padding: 150px 200px;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.7)), url(/image/kerala-food.png);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    background-attachment: fixed;
+}
+
+.press h2 {
+    text-transform: uppercase;
+    font-family: cursive;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px blue;
+    margin-bottom: 10px;
+    color: red;
+}
+
+.press p {
+
+    line-height: 20px;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.press button {
+
+    width: 200px;
+    height: 33px;
+    background: #ff2b85;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 4px 3px 3px black;
+    text-transform: uppercase;
+}
+
+.team {
+    padding: 150px 200px;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.7)), url(/image/must_try_Mumbai_street_food_1733918988680_1733918989313.webp);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    background-attachment: fixed;
+}
+
+.team h2 {
+
+    text-transform: uppercase;
+    font-family: cursive;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px blue;
+    margin-bottom: 10px;
+    color: pink;
+}
+
+.team p {
+
+    line-height: 20px;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.team button {
+
+    width: 200px;
+    height: 33px;
+    background: #ff2b85;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 4px 3px 3px black;
+    text-transform: uppercase;
+}
+
+
+.contact {
+    padding: 150px 200px;
+    text-align: center;
+    background: #ff2b85;
+
+}
+
+.contact h2 {
+
+    text-transform: uppercase;
+    font-family: cursive;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px blue;
+    margin-bottom: 10px;
+    color: yellow;
+}
+
+.contact p {
+
+    line-height: 20px;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.contact button {
+
+    width: 200px;
+    height: 33px;
+    background: white;
+    border: none;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 4px 3px 3px black;
+    text-transform: uppercase;
+}
+
+.testimonials {
+    padding: 100px 50px;
+    background: white;
+    text-align: center;
+}
+
+.testimonials h2 {
+    color: #ff2b85;
+    margin-bottom: 30px;
+
+}
+
+.testimonials .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.testimonials .card {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    color: #00bcd4;
+    font-size: 18px;
+}
+
+.footer-section p,
+.footer-section a,
+.footer-section li {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.6;
+    text-decoration: none;
+    list-style: none;
+}
+
+.footer-section a:hover {
+    color: #00bcd4;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    margin-top: 30px;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+@media(max-width:992px){
+    nav{
+        padding: 0 20px;
+
+    }
+    .menu a{
+        font-size: 16px;
+        margin: 0 6px;
+    }
+    
+        .about, .press, .team, .contact{
+            padding: 100px 80px;
+        }
+    
+}
+@media(max-width:768px){
+    .menu{
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+        border-top: 1px solid #ddd;
+    }
+    .menu.show{
+        display: flex;
+    }
+    .hamburger{
+        display: block;
+    }
+    .banner h2{
+        font-size: 32px;
+        width: 90%;
+    }
+    .about,
+    .press,
+    .team,
+    .contact{
+        padding: 80px 40px;
+    }
+    .footer-container{
+        grid-template-columns: 1fr 1fr;
+        text-align: left;
+    }
+}
+    
+    
